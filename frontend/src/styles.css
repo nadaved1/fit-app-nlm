@@ -1,0 +1,235 @@
+/* ------------------------------------------------------------------ */
+/*  Fit App NLM – styles                                              */
+/* ------------------------------------------------------------------ */
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Inter, system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+  background: radial-gradient(circle at top left, #172554, #0f172a 45%, #020617);
+  color: #e2e8f0;
+}
+
+.page {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 24px;
+}
+
+/* -- header --------------------------------------------------------- */
+
+.header-card {
+  margin-bottom: 18px;
+}
+
+.header-card h1 {
+  margin: 0;
+  font-size: 2rem;
+}
+
+.header-card p {
+  margin: 8px 0 0;
+  color: #94a3b8;
+}
+
+.badge {
+  font-size: 0.65em;
+  vertical-align: super;
+  background: linear-gradient(135deg, #2563eb, #22d3ee);
+  color: white;
+  padding: 2px 8px;
+  border-radius: 6px;
+  margin-left: 6px;
+  letter-spacing: 0.05em;
+}
+
+/* -- layout grid ---------------------------------------------------- */
+
+.layout {
+  display: grid;
+  gap: 16px;
+  grid-template-columns: 320px 1fr;
+}
+
+.card {
+  background: rgba(15, 23, 42, 0.72);
+  border: 1px solid rgba(148, 163, 184, 0.2);
+  border-radius: 16px;
+  backdrop-filter: blur(6px);
+  padding: 16px;
+}
+
+/* -- controls panel ------------------------------------------------- */
+
+.controls h2,
+.viewer h2 {
+  margin: 0 0 14px;
+}
+
+label {
+  display: block;
+  font-size: 0.9rem;
+  color: #94a3b8;
+  margin: 10px 0 6px;
+}
+
+select,
+input {
+  width: 100%;
+  border-radius: 10px;
+  border: 1px solid #334155;
+  background: #0f172a;
+  color: #e2e8f0;
+  padding: 10px 12px;
+}
+
+.toggle-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+}
+
+button {
+  cursor: pointer;
+  border: none;
+  border-radius: 10px;
+  padding: 10px 14px;
+  font-weight: 600;
+}
+
+.toggle-row button {
+  background: #1e293b;
+  color: #cbd5e1;
+}
+
+.toggle-row button.active {
+  background: #1d4ed8;
+  color: #eff6ff;
+}
+
+.actions {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 10px;
+  margin-top: 16px;
+}
+
+.primary {
+  background: linear-gradient(135deg, #2563eb, #22d3ee);
+  color: white;
+}
+
+.ghost {
+  background: #1e293b;
+  color: #e2e8f0;
+}
+
+.error {
+  color: #fca5a5;
+  font-size: 0.9rem;
+  margin-top: 12px;
+}
+
+/* -- video feed ----------------------------------------------------- */
+
+.viewer-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.dot {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.9rem;
+  color: #94a3b8;
+}
+
+.dot::before {
+  content: '';
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #64748b;
+}
+
+.dot.on {
+  color: #34d399;
+}
+
+.dot.on::before {
+  background: #34d399;
+  box-shadow: 0 0 6px #34d399;
+}
+
+.video-wrap {
+  margin-top: 10px;
+  aspect-ratio: 16 / 9;
+  border-radius: 12px;
+  overflow: hidden;
+  background: #020617;
+  border: 1px solid #334155;
+  position: relative;
+}
+
+.video-wrap img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.video-placeholder {
+  width: 100%;
+  height: 100%;
+  display: grid;
+  place-items: center;
+  color: #94a3b8;
+  font-size: 0.95rem;
+  position: absolute;
+  inset: 0;
+  background: rgba(2, 6, 23, 0.55);
+  z-index: 2;
+  pointer-events: none;
+}
+
+/* -- stats grid ----------------------------------------------------- */
+
+.stats-grid {
+  margin-top: 16px;
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.stat h3 {
+  margin: 0;
+  font-size: 0.9rem;
+  color: #94a3b8;
+}
+
+.stat p {
+  margin: 8px 0 0;
+  font-size: 1.8rem;
+  font-weight: 700;
+}
+
+.state-text {
+  text-transform: uppercase;
+  font-size: 1.3rem !important;
+}
+
+/* -- responsive ----------------------------------------------------- */
+
+@media (max-width: 960px) {
+  .layout {
+    grid-template-columns: 1fr;
+  }
+
+  .stats-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}

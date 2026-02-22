@@ -1,0 +1,12 @@
+{
+  "camera_index": 0,
+  "video_file": "pullups.mp4",
+  "default_exercise": "pushup",
+  "backend_host": "0.0.0.0",
+  "backend_port": 8000,
+  "frontend_port": 5173,
+  "frame_rate": 30,
+  "video_width": 1280,
+  "video_height": 720,
+  "overlay_enabled": true
+}
