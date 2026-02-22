@@ -2,6 +2,10 @@
 
 Real-time fitness tracking app using **Hailo pose estimation**, **FastAPI** (with WebSockets), and a **React** frontend.
 
+## Pre-requisites
+- activate hailo-apps (`venv-hailo-apps`)
+- `cd backend && pip install -r requirements.txt`
+
 ## Features
 
 - **Push-up counter** – tracks elbow angles to count full reps
